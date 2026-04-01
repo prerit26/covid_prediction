@@ -1,0 +1,10 @@
+data/raw/
+data/*.csv
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
